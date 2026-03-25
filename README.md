@@ -27,7 +27,7 @@ Started in industrial computer vision — built a defect detection system (87.5%
 <img src="https://img.shields.io/badge/LangGraph-1F5252?style=flat-square&logo=graphql&logoColor=white" />
 <img src="https://img.shields.io/badge/ChromaDB-4A8E8E?style=flat-square&logo=databricks&logoColor=white" />
 <img src="https://img.shields.io/badge/FAISS-2D6A6A?style=flat-square&logo=meta&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenAI_API-1F5252?style=flat-square&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenAI_API-1F5252?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgdmlld0JveD0iMCAwIDI0IDI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik0yMi40MTggOS44MjJhNS45MDMgNS45MDMgMCAwIDAtLjUyLTQuOTEgNi4xIDYuMSAwIDAgMC0yLjcyNi0yLjcxMyA2LjIyNiA2LjIyNiAwIDAgMC01LjMwNC0uMjU1IDUuOTUgNS45NSAwIDAgMC00LjM1NS0xLjkxNSA2LjEgNi4xIDAgMCAwLTMuODMyIDEuNDA5IDYuMDE1IDYuMDE1IDAgMCAwLTIuMDk5IDMuNTU2IDUuOTYgNS45NiAwIDAgMC0yLjM4MyAxLjA1NSA1Ljk5OCA1Ljk5OCAwIDAgMC0xLjg1OSA2LjY5MyA1LjkgNS45IDAgMCAwIC41MiA0LjkxMSA2LjEgNi4xIDAgMCAwIDIuNzI2IDIuNzEzIDYuMjI2IDYuMjI2IDAgMCAwIDUuMzAzLjI1NiA1Ljk1IDUuOTUgMCAwIDAgNC4zNTUgMS45MTUgNi4xIDYuMSAwIDAgMCAzLjgzMy0xLjQxIDYuMDE1IDYuMDE1IDAgMCAwIDIuMDk4LTMuNTU1IDUuOTYgNS45NiAwIDAgMCAyLjM4NC0xLjA1NiA1Ljk5OCA1Ljk5OCAwIDAgMCAxLjg1OC02LjY5Mk0xMi42NiAyMS4zNzhhMy44OSAzLjg5IDAgMCAxLTIuNTgtLjk3bC4xMy0uMDcyIDQuMjc2LTIuNDdhLjY5My42OTMgMCAwIDAgLjM0OC0uNlYxMC44NWwxLjgwOCAxLjA0NHMuMDE5LjAxLjAyNS4wMjd2NC45OTRhMy44OTYgMy44OTYgMCAwIDEtNC4wMDcgMy41MTJabS04LjM5NS0zLjg1OGEzLjgxOCAzLjgxOCAwIDAgMS0uNDY5LTIuNjUybC4xMy4wNzkgNC4yNzcgMi40NjlhLjcwMi43MDIgMCAwIDAgLjY5NiAwbDUuMjIzLTMuMDE1djIuMDlhLjA2NS4wNjUgMCAwIDEtLjAyOC4wNTNsLTQuMzI1IDIuNDk2YTMuOTEgMy45MSAwIDAgMS01LjUwNC0xLjUyWm0tMS4wOTItOS4wNjRhMy44NTggMy44NTggMCAwIDEgMi4xMTEtMS43NTN2NS4wOTJhLjY4LjY4IDAgMCAwIC4zNDYuNTk2bDUuMTk1IDIuOTk5LTEuODA4IDEuMDQ0LS4wMjctLjAxNC00LjMyNi0yLjQ5NmEzLjg5NiAzLjg5NiAwIDAgMS0xLjQ5MS01LjQ2OFptMTQuNTggMy4zODctNS4yMjItMy4wMTYgMS44MDgtMS4wNDQuMDI3LjAxNCA0LjMyNiAyLjQ5NmEzLjg5NyAzLjg5NyAwIDAgMS0uNTk2IDYuOTg2di01LjA5MWEuNjgyLjY4MiAwIDAgMC0uMzQzLS41OTVabTEuNzk4LTIuNjctLjEzLS4wOC00LjI3Ni0yLjQ3YS43MDIuNzAyIDAgMCAwLS42OTYgMEw5LjIyNiA5LjQ0MlY3LjM1MmEuMDY1LjA2NSAwIDAgMSAuMDI4LS4wNTNsNC4zMjUtMi40OTZhMy44OTcgMy44OTcgMCAwIDEgNS45NzMgMy40MzRaTTguNDUgMTIuOTdsLTEuODA4LTEuMDQ0YS4wNjEuMDYxIDAgMCAxLS4wMjUtLjAyN1Y2LjkwNWEzLjg5NiAzLjg5NiAwIDAgMSA2LjU5My0yLjg0bC0uMTMuMDcyLTQuMjc3IDIuNDdhLjY5My42OTMgMCAwIDAtLjM0OC42djYuMDNaTTkuMjI2IDExLjJsMi4zMjUtMS4zNDIgMi4zMjQgMS4zNDJ2Mi42ODRsLTIuMzI0IDEuMzQyLTIuMzI1LTEuMzQyWiIvPjwvc3ZnPg==&logoColor=white" />
 <img src="https://img.shields.io/badge/Anthropic_API-4A8E8E?style=flat-square&logo=anthropic&logoColor=white" />
 </td>
 </tr>
@@ -57,6 +57,7 @@ Started in industrial computer vision — built a defect detection system (87.5%
 <img src="https://img.shields.io/badge/Docker-1F5252?style=flat-square&logo=docker&logoColor=white" />
 <img src="https://img.shields.io/badge/Streamlit-4A8E8E?style=flat-square&logo=streamlit&logoColor=white" />
 <img src="https://img.shields.io/badge/SQL-2D6A6A?style=flat-square&logo=sqlite&logoColor=white" />
+<img src="https://img.shields.io/badge/HuggingFace-1F5252?style=flat-square&logo=huggingface&logoColor=white" />
 </td>
 </tr>
 </table>
